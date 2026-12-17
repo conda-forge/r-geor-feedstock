@@ -3,7 +3,7 @@
 
 package:
   name: r-geor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -15,7 +15,7 @@ source:
     - no_tcltk.patch
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
